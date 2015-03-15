@@ -40,7 +40,7 @@ Response:
 
 Url: **/dreams/:id** (ID is the dream ID)
 
-Params: <none>
+Params: [none]
 
 Method: GET
 
@@ -127,7 +127,7 @@ Failure response:
 
 Url: **/dreams/:id** (ID is the dream ID)
 
-Params: <none>
+Params: [none]
 
 Method: DELETE
 
