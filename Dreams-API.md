@@ -38,7 +38,7 @@ Response:
 
 ## Fetch one dream
 
-Url: **/dreams/:id**
+Url: **/dreams/:id** (ID is the dream ID)
 
 Params: <none>
 
@@ -59,7 +59,7 @@ Response:
 
 Url: **/dreams**
 
-Params:
+Params (all required):
 
     [dream][description] = <string>
     [dream][dream_type]  = <string: use either "Personal" or "Professional"
@@ -89,3 +89,59 @@ Failure response:
         "message": "Description can't be blank."
     }
 
+## Update dream
+
+Url: **/dreams/:id** (ID is the dream ID)
+
+Params (optional, can't be nil):
+
+    [dream][description] = <string>
+    [dream][dream_type]  = <string: use either "Personal" or "Professional"
+    [dream][user_id]     = <integer>
+
+Method: PUT
+
+Successful response:
+
+    {
+        "status": 200,
+        "message": "dream updated successfully",
+        "dream": {
+            "id": 3,
+            "description": "I will climb Mt. Kilimanjaro",
+            "dream_type": "Personal",
+            "created_at": "2015-03-15T03:30:34.488Z",
+            "updated_at": "2015-03-15T03:30:34.488Z",
+            "user_id": 1
+        }
+    }
+
+Failure response:
+
+    {
+        "status": 500,
+        "message": "Description can't be blank."
+    }
+
+## Delete dream
+
+Url: **/dreams/:id** (ID is the dream ID)
+
+Params: <none>
+
+Method: DELETE
+
+Response:
+
+    {
+        "status": 200,
+        "message": "dream destroyed successfully",
+        "dream": {
+            "id": 3,
+            "description": "I will climb Mt. Kilimanjaro",
+            "dream_type": "Personal",
+            "created_at": "2015-03-15T03:30:34.488Z",
+            "updated_at": "2015-03-15T03:30:34.488Z",
+            "user_id": 1
+        }
+    }
