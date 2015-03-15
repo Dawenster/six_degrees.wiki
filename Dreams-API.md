@@ -2,7 +2,7 @@
 
 Url: **/dreams**
 
-Params: <none>
+Params: [none]
 
 Method: GET
 
