@@ -1,3 +1,7 @@
+## Current domain
+
+    http://six-degrees-app.herokuapp.com/
+
 ## Fetch all dreams
 
 Url: **/dreams**
