@@ -1,5 +1,3 @@
-# Dreams API
-
 ## Fetch all dreams
 
 URL: **/dreams**
