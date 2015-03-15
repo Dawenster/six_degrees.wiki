@@ -12,11 +12,11 @@ Response:
         {
             "user": {
                 "id": 6,
-                "email": "dwen.fb@gmail.com",
+                "email": "big.dreamer@gmail.com",
                 "created_at": "2014-11-01T01:08:12.418Z",
                 "updated_at": "2014-11-01T01:08:12.418Z",
                 "provider": "facebook",
-                "uid": "10100939484582971",
+                "uid": "10100939484582999",
                 "name": "David Wen",
                 "image": "https://fbcdn-profile-a.akamaihd.net/...",
                 "first_name": "David",
