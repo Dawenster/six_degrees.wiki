@@ -66,7 +66,8 @@ Url: **/dreams**
 Params (all required):
 
     [dream][description] = <string>
-    [dream][dream_type]  = <string: use either "Personal" or "Professional"
+    [dream][dream_type]  = <string: use either "Personal" or "Professional">
+    authentication_token = <string: passed back upon signup / login; should be stored locally>
 
 Method: POST
 
@@ -96,11 +97,11 @@ Failure response:
 
 Url: **/dreams/:id** (ID is the dream ID)
 
-Params (optional, can't be nil):
+Params (optional, can't be nil; authentication_token required):
 
     [dream][description] = <string>
     [dream][dream_type]  = <string: use either "Personal" or "Professional"
-    [dream][user_id]     = <integer>
+    authentication_token = <string: passed back upon signup / login; should be stored locally>
 
 Method: PUT
 
@@ -130,7 +131,9 @@ Failure response:
 
 Url: **/dreams/:id** (ID is the dream ID)
 
-Params: [none]
+Params:
+
+    authentication_token = <string: passed back upon signup / login; should be stored locally>
 
 Method: DELETE
 
