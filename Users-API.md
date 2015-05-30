@@ -101,8 +101,8 @@ Url: **api/login_user**
 
 Params (all required):
 
-    email       = <string>
-    password    = <string>
+    email    = <string>
+    password = <string>
 
 Method: POST
 
