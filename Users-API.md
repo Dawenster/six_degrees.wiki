@@ -94,3 +94,92 @@ Failure response (sample):
         "status": 400,
         "message": "Email has already been taken."
     }
+
+## Login user by email
+
+Url: **api/login_user**
+
+Params (all required):
+
+    email       = <string>
+    password    = <string>
+
+Method: POST
+
+Successful response:
+
+    {
+        "status": 200,
+        "message": "User logged in successfully!",
+        "user": {
+            "id": 36,
+            "email": "david@wen.com",
+            "created_at": "2015-05-30T05:08:08.925Z",
+            "updated_at": "2015-05-30T05:08:08.925Z",
+            "provider": null,
+            "uid": null,
+            "name": null,
+            "image": null,
+            "authentication_token": "PxMv_NAP5f8abhWng3ag",
+            "first_name": "David",
+            "last_name": "Wen",
+            "gender": null,
+            "timezone": null,
+            "avatar_file_name": null,
+            "avatar_content_type": null,
+            "avatar_file_size": null,
+            "avatar_updated_at": null,
+            "admin": false
+        }
+    }
+
+Failure response (sample):
+
+    {
+        "status": 400,
+        "message": "Wrong email or password."
+    }
+
+## Login user by Facebook
+
+Url: **api/login_user**
+
+Params (all required):
+
+    uid = <integer>
+
+Method: POST
+
+Successful response:
+
+    {
+        "status": 200,
+        "message": "User logged in successfully!",
+        "user": {
+            "id": 38,
+            "email": "vhdxfeq_mcdonaldsky_1432963728@tfbnw.net",
+            "created_at": "2015-05-30T05:30:26.423Z",
+            "updated_at": "2015-05-30T05:30:26.423Z",
+            "provider": "facebook",
+            "uid": "100009306268516",
+            "name": "Carol Amicjfbfheaf McDonaldsky",
+            "image": null,
+            "authentication_token": "ccarTDyoRjsBTN_MXzYA",
+            "first_name": "Carol",
+            "last_name": "Carol McDonaldsky",
+            "gender": "male",
+            "timezone": -8,
+            "avatar_file_name": null,
+            "avatar_content_type": null,
+            "avatar_file_size": null,
+            "avatar_updated_at": null,
+            "admin": false
+        }
+    }
+
+Failure response (sample):
+
+    {
+        "status": 400,
+        "message": "User with ID 100009306268526 not found"
+    }
