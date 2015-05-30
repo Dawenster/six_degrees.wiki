@@ -1,6 +1,6 @@
 ## Create user
 
-Url: **/mobile_create_user**
+Url: **api/create_user**
 
 Params (all required):
 
