@@ -67,7 +67,6 @@ Params (all required):
 
     [dream][description] = <string>
     [dream][dream_type]  = <string: use either "Personal" or "Professional"
-    [dream][user_id]     = <integer>
 
 Method: POST
 
