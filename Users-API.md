@@ -1,7 +1,3 @@
-## Current domain
-
-    http://six-degrees-app.herokuapp.com/
-
 ## Create user
 
 Url: **/mobile_create_user**
