@@ -106,6 +106,8 @@ Params (all required):
 
 Method: POST
 
+Note: This sets a new authentication_token for the user, if the user logged out via the API
+
 Successful response:
 
     {
@@ -133,7 +135,7 @@ Successful response:
         }
     }
 
-Failure response (sample):
+Failure response:
 
     {
         "status": 400,
@@ -149,6 +151,8 @@ Params (all required):
     uid = <integer>
 
 Method: POST
+
+Note: This sets a new authentication_token for the user, if the user logged out via the API
 
 Successful response:
 
@@ -177,9 +181,35 @@ Successful response:
         }
     }
 
-Failure response (sample):
+Failure response:
 
     {
         "status": 400,
         "message": "User with ID 100009306268526 not found"
+    }
+
+## Logout user
+
+Url: **api/logout_user**
+
+Params (all required):
+
+    authentication_token = <string>
+
+Method: DELETE
+
+Note: This deletes sets the user's authentication_token to nil on the server
+
+Successful response:
+
+    {
+        "status": 200,
+        "message": "User logged out successfully!"
+    }
+
+Failure response (sample):
+
+    {
+        "status": 401,
+        "message": "Please sign in first."
     }
