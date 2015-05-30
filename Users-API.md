@@ -2,7 +2,7 @@
 
 Url: **api/create_user**
 
-Params (all required except for facebook_id):
+Params (all required):
 
     email       = <string>
     password    = <string>
