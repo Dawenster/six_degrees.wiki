@@ -1,1 +1,3 @@
-Welcome to the six_degrees wiki!
+## Current domain
+
+    http://six-degrees-app.herokuapp.com/
