@@ -12,7 +12,7 @@ Method: POST
 
 Successful response:
 
-        {
+    {
         "status": 200,
         "message": {
             "id": 36,
