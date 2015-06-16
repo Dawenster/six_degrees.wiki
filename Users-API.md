@@ -8,6 +8,8 @@ Params (all required):
 
 Method: GET
 
+Note: If there's an uploaded image or no image, the return is still an image url for small_avatar and large_avatar
+
 Successful response:
 
     {
@@ -32,7 +34,9 @@ Successful response:
             "avatar_file_size": null,
             "avatar_updated_at": null,
             "admin": false
-        }
+        },
+        "small_avatar": "https://graph.facebook.com/10100939484582971/picture",
+        "large_avatar": "https://graph.facebook.com/10100939484582971/picture?width=350&height=350"
     }
 
 Failure response (sample):
